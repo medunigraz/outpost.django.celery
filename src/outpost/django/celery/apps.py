@@ -11,4 +11,4 @@ class CeleryConfig(AppConfig):
     verbose_name = "Celery"
 
     def ready(self):
-        logger.info(f'Loaded celery instance {app.main}')
+        logger.info(f"Loaded celery instance {app.main}")

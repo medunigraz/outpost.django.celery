@@ -1,1 +1,1 @@
-default_app_config = 'outpost.django.celery.apps.CeleryConfig'
+default_app_config = "outpost.django.celery.apps.CeleryConfig"
